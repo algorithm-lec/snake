@@ -1,0 +1,1 @@
+![대체 텍스트](docs/image.png)
